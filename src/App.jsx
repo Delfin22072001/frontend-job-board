@@ -6,15 +6,12 @@ import {Routes, Route, BrowserRouter} from 'react-router-dom'
 
 function App(){
 
-  localStorage.setItem('jobList', JSON.stringify(data))
-  const jobDetailsList = JSON.parse(localStorage.getItem('jobList'))
-
   return (
     <>
     <BrowserRouter>
       <Routes>
         <Route path="/jobdetails/:jobid" element={<ShowDetails jobDetails={data}/>}/>
-        <Route path="/" element={<Home jobDetails={jobDetailsList}/>}/>
+        <Route path="/" element={<Home jobDetails={data}/>}/>
         <Route path="/appliedJobs" element={<AppliedJobs/>}/>
       </Routes>
     </BrowserRouter>

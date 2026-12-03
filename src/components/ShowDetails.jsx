@@ -7,13 +7,16 @@ export default function ShowDetails({ jobDetails }) {
   const { jobid } = useParams()
   const [message, setMessage] = useState("")
   const navigate = useNavigate()
+  const appliedJobId = []
 
   const selectedDetails = jobDetails.find((item) => item.id === Number(jobid))
 
-  const applyJob = () => {
+  const applyJob = (selectedId) => {
+    appliedJobId.push(selectedId)
+    localStorage.setItem('appliedId', JSON.stringify(appliedJobId))
     setMessage("Applied successfully!!!")
     setTimeout(() => {
-      setMessage(null);
+      setMessage("");
     }, 1000);
   }
 
@@ -34,7 +37,7 @@ export default function ShowDetails({ jobDetails }) {
           <p className="my-2">{selectedDetails.location}</p>
           <p>{selectedDetails.salary}</p>
           <div>
-            <button onClick={applyJob} className="my-btn">Apply Now</button>
+            <button onClick={() => applyJob(selectedDetails.id)} className="my-btn">Apply Now</button>
           </div>
 
           <h5 className="mt-4 mb-3">Full job description</h5>
