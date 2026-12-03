@@ -19,7 +19,7 @@ export default function AppliedJobs({ jobDetails }) {
               </div>
               <div className="my-jobs">
                 <h6>{jobs.role}</h6>
-                <p className="my-2">{jobs.company}</p>
+                <p className="my-2 company-name">{jobs.company}</p>
                 <p>{jobs.location}</p>
               </div>
             </div>

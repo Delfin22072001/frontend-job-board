@@ -174,7 +174,7 @@ p {
   font-weight: 600;
 }
 
-.card .company-name,
+.company-name,
 .search-container i,
 .card .skills {
   color: var(--text-secondary);
@@ -270,7 +270,7 @@ p {
     font-size: 30px;
   }
 
-  .card-container {
+  .card-container, .applied-jobs-container {
     grid-template-columns: 1fr;
   }
 }
