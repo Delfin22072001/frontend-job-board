@@ -6,6 +6,9 @@ import {Routes, Route, BrowserRouter} from 'react-router-dom'
 
 function App(){
 
+  localStorage.setItem('jobList', JSON.stringify(data))
+  const jobDetailsList = JSON.parse(localStorage.getItem('jobList'))
+
   return (
     <>
     <BrowserRouter>
