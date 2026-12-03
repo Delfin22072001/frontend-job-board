@@ -12,7 +12,7 @@ function App(){
       <Routes>
         <Route path="/jobdetails/:jobid" element={<ShowDetails jobDetails={data}/>}/>
         <Route path="/" element={<Home jobDetails={data}/>}/>
-        <Route path="/appliedJobs" element={<AppliedJobs/>}/>
+        <Route path="/appliedJobs" element={<AppliedJobs jobDetails={data}/>}/>
       </Routes>
     </BrowserRouter>
     </>

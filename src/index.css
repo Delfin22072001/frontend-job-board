@@ -136,7 +136,7 @@ p {
 }
 
 /* card */
-.card-container {
+.card-container, .applied-jobs-container {
   display: grid;
   gap: 20px;
   grid-template-columns: repeat(2, 1fr);
@@ -162,6 +162,16 @@ p {
 .details-card ul li::marker{
   font-size: 18px;
   color:var(--text-secondary);
+}
+
+.details-card i{
+  font-size: 25px;
+  color:var(--shadow)
+}
+
+.my-jobs h6{
+  font-size: 18px;
+  font-weight: 600;
 }
 
 .card .company-name,
@@ -191,7 +201,7 @@ p {
   font-size: 12px;
 }
 
-.job-details {
+.job-details, .applied-jobs-container {
   min-height: 10vh;
 }
 
