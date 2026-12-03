@@ -1,0 +1,266 @@
+:root {
+  /* Brand Colors */
+  --primary-color: #142B4A;
+  --accent-color: #21efd7;
+  --accent-hover: #1af6e3;
+  --accent-active: #3eded0;
+
+  /* Background Colors */
+  --body-bg: #F8FAFC;
+  --card-bg: #FFFFFF;
+  --section-bg: #F1F5F9;
+
+  /* Text Colors */
+  --text-primary: #172033;
+  --text-secondary: #64748B;
+  --text-light: #FFFFFF;
+
+  /* UI Colors */
+  --shadow: #eeebeb;
+  --border: #e1dede;
+
+  /* Status Colors */
+  --success-color: #16A34A;
+  --warning-color: #F59E0B;
+  --danger-color: #DC2626;
+
+  /* Fonts */
+  --heading-font: 'Plus Jakarta Sans', sans-serif;
+  --body-font: 'Inter', sans-serif;
+}
+
+body {
+  background-color: var(--body-bg);
+  font-family: var(--body-font);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--heading-font);
+}
+
+p {
+  line-height: 1.5em;
+}
+
+/* navbar */
+.navbar {
+  position:fixed;
+  top: 0;
+  left: 0;
+  z-index: 1;
+  width: 100%;
+}
+
+.navbar-brand {
+  font-weight: 400;
+  font-size: 25px;
+  color: var(--accent-color);
+}
+
+.login-text{
+  color: var(--accent-color);
+  font-size:18px;
+  text-decoration: none;
+}
+
+.navbar-brand:hover,
+.navbar-brand:focus {
+  cursor: pointer;
+  color: var(--accent-hover);
+}
+
+.navbar.scrolled {
+  background-color: var(--primary-color);
+  box-shadow: 0 2px 10px var(--primary-color);
+}
+
+/* hero page */
+.hero {
+  min-height: 50vh;
+  padding-top: 70px; /* space for the fixed navbar */
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-contents h1 {
+  font-size: 35px;
+  color: var(--text-light);
+}
+
+.search-container {
+  margin: 20px 0;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 5px;
+  background-color: var(--card-bg);
+}
+
+.search-container input {
+  height: 40px;
+  width: 100%;
+  font-size: 16px;
+  border: none;
+  padding: 0 0 0 40px;
+}
+
+.search-container input:focus {
+  outline: none;
+}
+
+.search-container .my-btn {
+  margin-left: 10px;
+}
+
+.job-role,
+.job-location {
+  position: relative;
+  flex: 1 1 200px;
+  max-width: 400px;
+}
+
+.fa-magnifying-glass,
+.fa-location-dot {
+  position: absolute;
+  left: 10px;
+  top: 10px;
+  font-size: 18px;
+}
+
+.search-error{
+  color:var(--danger-color)
+}
+
+/* card */
+.card-container {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.card,
+.details-card {
+  padding: 15px;
+  border-radius: 10px;
+  background-color: var(--card-bg);
+  box-shadow: 0 0 10px var(--shadow);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h5 {
+  font-weight: 800;
+}
+
+.details-card ul li::marker{
+  font-size: 18px;
+  color:var(--text-secondary);
+}
+
+.card .company-name,
+.search-container i,
+.card .skills {
+  color: var(--text-secondary);
+}
+
+.my-btn {
+  background-color: var(--accent-color);
+  border: 1px solid var(--accent-color);
+  padding: 8px 10px;
+  border-radius: 5px;
+}
+
+.my-btn:hover {
+  cursor: pointer;
+  background-color: var(--accent-hover);
+}
+
+.my-btn:active {
+  background-color: var(--accent-color);
+}
+
+.job-posted p {
+  color: var(--text-secondary);
+  font-size: 12px;
+}
+
+.job-details {
+  min-height: 10vh;
+}
+
+.back-arrow i{
+  color:var(--text-secondary);
+}
+
+.message-slider{
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  background-color: var(--accent-color);
+  padding: 12px 24px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  z-index: 1000;
+  animation: slideDown 0.35s forwards;
+}
+
+@keyframes slideDown {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -120%);
+  }
+  100% {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
+
+@media (max-width:1200px) {
+
+  .hero {
+    min-height: 40vh;
+  }
+
+  .job-role,
+  .job-location {
+    flex-basis: 100%;
+    max-width: none;
+  }
+
+  .search-container .my-btn {
+    width: 100%;
+    margin: 10px 0 0;
+  }
+
+  .search-container{
+    border:none;
+    background-color: transparent;
+  }
+
+  .search-container input{
+    border:1px solid var(--border);
+    border-radius:5px;
+  }
+}
+
+@media (max-width:600px) {
+
+  .hero {
+    min-height: 50vh;
+  }
+
+  .hero-contents h1 {
+    font-size: 30px;
+  }
+
+  .card-container {
+    grid-template-columns: 1fr;
+  }
+}
