@@ -28,8 +28,7 @@ export default function ShowDetails({ jobDetails }) {
           <div className="message-slider">{message}</div>
         )}
         <div className="back-arrow">
-          <i className="fa-solid fa-arrow-left me-2"></i>
-          <button onClick={() => navigate(-1)} className="my-btn mb-3">Back</button>
+          <button onClick={() => navigate(-1)} className="my-btn1 mb-3"><i className="fa-solid fa-arrow-left me-2"></i>Back</button>
         </div>
         <div className="details-card p-4">
           <h4>{selectedDetails.role}</h4>

@@ -25,7 +25,7 @@ export default function Navbar() {
         <nav className={`navbar ${solid ? 'scrolled' : ''}`}>
           <div className="container">
             <Link className="navbar-brand" to="/">JobOrbit</Link>
-            <Link className="login-text" to="/appliedJobs">Applied Jobs</Link>
+            <Link title="My Jobs" className="login-text" to="/appliedJobs"><i className="fa-solid fa-bookmark fs-4"></i></Link>
           </div>
         </nav>
       </header>

@@ -196,6 +196,11 @@ p {
   background-color: var(--accent-color);
 }
 
+.my-btn1{
+  border:none;
+  background-color: var(--body-bg);
+}
+
 .job-posted p {
   color: var(--text-secondary);
   font-size: 12px;
